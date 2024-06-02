@@ -176,6 +176,7 @@ void xTupleMessageOutput(QtMsgType type, const char *pMsg)
   if(omfgThis && notify && iserror)
     omfgThis->sNewErrorMessage();
 
-  printf("%s\n", qPrintable(msg));
+  fprintf(stdout, "%s\n", qPrintable(msg));
+  fflush(stdout);
 }
 
